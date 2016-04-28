@@ -1,0 +1,1 @@
+Physic is based on Box2d. In Javity detect all collision or trigger is done via this engine. 
