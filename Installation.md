@@ -63,5 +63,4 @@ tasks.eclipse.doLast {
     delete ".project"
 }
 ```
-
 4. Update your gradle project.
