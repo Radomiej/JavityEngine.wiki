@@ -1,6 +1,6 @@
 Javity based on libgdx but their API is similar to Unity(*for 2D Game).
 
-You can visit [Unity Manual](http://docs.unity3d.com/Manual/index.html) for learn programming in Javity.
+You can visit [Unity Manual](http://docs.unity3d.com/Manual/index.html) for learn programming aspect in Javity.
 
 Diffrent is:
 * In prepare scene, becouse Javity don`t have any editor yet and you must prepare scene manualy via SceneBulider.
