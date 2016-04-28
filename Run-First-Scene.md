@@ -96,10 +96,10 @@ Prefabs.addComponent(logo, new Camera());
 You must create scene object too, and put all GameObject which you need to one:
 ```java
 Scene scene = new CustomScene();
-		scene.instantiateGameObject(logo, new Vector2(100, 400));
-		scene.instantiateGameObject(logo2, new Vector2(250, 300));
-		scene.instantiateGameObject(logo3, new Vector2(50, 500));
-		scene.instantiateGameObject(ground, new Vector2(250, 0));
+scene.instantiateGameObject(logo, new Vector2(100, 400));
+scene.instantiateGameObject(logo2, new Vector2(250, 300));
+scene.instantiateGameObject(logo3, new Vector2(50, 500));
+scene.instantiateGameObject(ground, new Vector2(250, 0));
 ``` 
 
 Next parse scene to json string and return it:
