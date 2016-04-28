@@ -63,7 +63,7 @@ public class Scene0Bulider implements SceneBulider{
 		Prefabs.addComponent(logo2, new Rigidbody());
 		Prefabs.addComponent(logo2, new RectangleCollider());
 		MyComponent myComponent = new MyComponent();
-//		myComponent.parent = logo;
+		myComponent.parent = logo;
 		Prefabs.addComponent(logo2, myComponent);
 		
 		
@@ -80,5 +80,33 @@ public class Scene0Bulider implements SceneBulider{
 		return sceneJson;
 	}
 }
+
+```
+
+This above code emulated manual scene creation via Unity Editor. You can use Prefab class to create custom new GameObject prefabs and add to them new components and set custom values to variable in them:
+
+```java
+GameObject logo = Prefabs.createGameObject();
+Prefabs.addComponent(logo, new SpriteRenderer("resources/atlas/images.atlas#babel"));
+Prefabs.addComponent(logo, new Rigidbody());
+Prefabs.addComponent(logo, new RectangleCollider());
+Prefabs.addComponent(logo, new Camera());
+```
+
+You must create scene object too, and put all GameObject which you need to one:
+```java
+Scene scene = new CustomScene();
+		scene.instantiateGameObject(logo, new Vector2(100, 400));
+		scene.instantiateGameObject(logo2, new Vector2(250, 300));
+		scene.instantiateGameObject(logo3, new Vector2(50, 500));
+		scene.instantiateGameObject(ground, new Vector2(250, 0));
+``` 
+
+Next parse scene to json string and return it:
+
+```java
+
+String sceneJson = SceneManager.saveToJson(scene);		
+return sceneJson;
 
 ```
