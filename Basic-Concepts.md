@@ -8,4 +8,4 @@ Diffrent is:
 
 Physic -> JPhysic, Input -> JInput
 
-* Some things is in limitation or have difrents logic. See [[Physic|Physic]]
+* Some things is in limitation or have different logic. See [[Physic|Physic]]
