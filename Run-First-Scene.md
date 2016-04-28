@@ -110,3 +110,5 @@ String sceneJson = SceneManager.saveToJson(scene);
 return sceneJson;
 
 ```
+
+Go to [[Basic Concepts|Basic Concepts]] for more details.
