@@ -2,4 +2,6 @@ Welcome to the JavityEngine wiki!
 
 Getting started:
 
-[Prepare gradle dependencies]
+[[Installation|Installation]]
+
+[[Prepare first scene|First Scene]] 
