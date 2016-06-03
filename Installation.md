@@ -63,5 +63,5 @@ tasks.eclipse.doLast {
     delete ".project"
 }
 ```
-4 . Update your gradle project.
-
+4 . Change appName = "JavityEngine" if you need.
+5 . Update your gradle project.
