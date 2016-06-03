@@ -1,4 +1,4 @@
-1. Before start you must setup in all platforms run scene. Example for Desktop this look this:
+1. Before start you must setup in all platforms run scene. Example for Desktop it look this:
 
 ```java
 
