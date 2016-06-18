@@ -83,7 +83,7 @@ In first you must create GameObject with Canvas component:
 
  On them you can put diffrent GUI object like buttons, labels etc.
 
-Label:
+**Label:**
 
 ```java
 
@@ -94,7 +94,7 @@ Label:
 
 ```
 
-TextButton:
+**TextButton:**
 
 ```java
 
@@ -111,7 +111,7 @@ TextButton:
 
 ```
 
-TextField:
+**TextField:**
 
 ```java
 
