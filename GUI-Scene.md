@@ -110,3 +110,15 @@ TextButton:
 	Prefabs.addComponent(button, jButton);
 
 ```
+
+TextField:
+
+```java
+
+  JGameObject textField = Prefabs.createGameObject();
+  textField.getTransform().setParent(canvas);
+  JTextField jTextField = new JTextField();
+  jTextField.fontColor = Color.BLUE;
+  Prefabs.addComponent(textField, jTextField);
+
+```
