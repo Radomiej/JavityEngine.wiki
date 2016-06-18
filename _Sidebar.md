@@ -5,4 +5,4 @@
   - [[Installation|Installation]]
   - [[Prepare first scene|Run-First-Scene]] 
   - [[GUI Scene|GUI Scene]] 
-* Classes 
+* [[Classes|Classes]] 
