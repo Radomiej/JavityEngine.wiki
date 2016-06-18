@@ -102,7 +102,7 @@ scene.instantiateGameObject(logo3, new Vector2(50, 500));
 scene.instantiateGameObject(ground, new Vector2(250, 0));
 ``` 
 
-Next parse scene to json string and return it:
+Next parse scene to json string and return it(you don`t have must parse scene to json but it is recommended for validate good code structure in **development mode**):
 
 ```java
 
