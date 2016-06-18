@@ -5,4 +5,5 @@
   - [[Installation|Installation]]
   - [[Prepare first scene|Run-First-Scene]] 
   - [[GUI Scene|GUI Scene]] 
+  - [[Touchable JGameObject|Touchable JGameObject]]
 * [[Classes|Classes]] 
