@@ -1,4 +1,5 @@
-While runtime you can add new GameObject or remove existing. 
+## Add new GameObject
+
 To add new GameObject you must have Prefab or other exist GameObject to clone him. And you must set new position instantiate object.
 Example:
 
@@ -23,3 +24,24 @@ public class MapComponent extends DefaultComponent {
 }
 
 ``` 
+
+## Remove GameObject
+
+To remove GameObject you must use destroyGameObject method from current Scene object. Example remove this gameObject after 2s(60 tick update per secound): 
+
+```java
+
+public class MyComponent extends DefaultComponent {
+
+	public int count = 120;	
+		
+	@Override
+	public void update() {		
+		count--;
+		if (count == 0) {			
+		    JSceneManager.current.destroyGameObject(getGameObject());
+		}
+	}	
+}
+
+```
