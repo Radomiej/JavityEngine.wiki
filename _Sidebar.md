@@ -9,4 +9,5 @@
   - [[Add/Remove GameObject|Add and Remove GameObject]]
   - [[Physic Scene|Use Physic on Scene]]
   - [[Spine Animations|Spine Animations]]
+  - [[Shader example|Shader example]]
 * [[Classes|Classes]] 
