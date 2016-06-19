@@ -1,0 +1,1 @@
+If you need draw primitive shape like line, polyline, rectangle or circle you can use ShapeRenderer component.
