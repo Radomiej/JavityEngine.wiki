@@ -1,4 +1,4 @@
-# Create GameObject with animations
+## Create GameObject with animations
 
 ```java
 
@@ -10,8 +10,11 @@ Prefabs.addComponent(logo3, new SpineTestComponent());
 Prefabs.addComponent(logo3, new Camera());
 
 ```
+**Camera** components sets view on this object. Camera will be folow this GameObject.
 
-# Create test component set start animation
+**Rigidbody** and **RectangleCollider** see [[Physic Scene|]]
+
+## Create test component which set start animation
 
 ```java
 
