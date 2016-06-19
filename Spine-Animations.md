@@ -12,7 +12,7 @@ Prefabs.addComponent(logo3, new Camera());
 ```
 **Camera** components sets view on this object. Camera will be folow this GameObject.
 
-**Rigidbody** and **RectangleCollider** see [[Physic Scene|]]
+**Rigidbody** and **RectangleCollider** see [[Physic Scene|Use Physic on Scene]]
 
 ## Create test component which set start animation
 
