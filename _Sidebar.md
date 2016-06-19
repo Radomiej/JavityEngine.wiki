@@ -8,4 +8,5 @@
   - [[Touchable JGameObject|Touchable JGameObject]]
   - [[Add/Remove GameObject|Add and Remove GameObject]]
   - [[Physic Scene|Use Physic on Scene]]
+  - [[Spine Animations|Spine Animations]]
 * [[Classes|Classes]] 
