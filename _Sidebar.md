@@ -6,4 +6,5 @@
   - [[Prepare first scene|Run-First-Scene]] 
   - [[GUI Scene|GUI Scene]] 
   - [[Touchable JGameObject|Touchable JGameObject]]
+  - [[Runtime instantiate/destroy GameObject|Runtime instantiate/destroy GameObject]]
 * [[Classes|Classes]] 
