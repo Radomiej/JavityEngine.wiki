@@ -12,3 +12,4 @@
   - [[Shader example|Shader example]]
   - [[Custom Shape|Custom Shape]]
 * [[Classes|Classes]] 
+  - [[JGameObject|JGameObject]]
