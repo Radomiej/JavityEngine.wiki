@@ -64,4 +64,5 @@ tasks.eclipse.doLast {
 }
 ```
 4 . Change appName = "JavityEngine" if you need.
+
 5 . Update your gradle project.
