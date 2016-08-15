@@ -50,33 +50,6 @@ public class MyComponent extends DefaultComponent {
 
 ```
 
-example scene and GameObject with own components:
-
-```java
-
-public class SceneMapBulider implements SceneBulider{
-	@Override
-	public String getSceneJson() {
-		
-		long size = (long) Math.pow(2, 18);
-		JGameObject map = Prefabs.createGameObject();
-		Prefabs.addComponent(map, new SpriteRenderer("badlogic.jpg"));
-		Prefabs.addComponent(map, new MyComponent());
-		Prefabs.addComponent(map, new RectangleCollider(size, size));
-		Prefabs.addComponent(map, new Rigidbody(true));
-		map.getTransform().setScale(new Vector2(1, 1));;
-		
-		
-		Scene scene = new CustomScene();
-		scene.instantiateGameObject(map, new Vector2(100, 100));
-		
-		String sceneJson = JSceneManager.saveToJson(scene);
-		return sceneJson;
-	}
-}
-
-```
-
 You can use MyComponent to input handled and move map if is dragging:
 
 ```java
