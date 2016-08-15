@@ -23,63 +23,60 @@ public class DesktopLauncher {
 
 ```java
 
+package pl.radomiej.test;
+
 import org.javity.components.Camera;
 import org.javity.components.RectangleCollider;
 import org.javity.components.Rigidbody;
 import org.javity.components.SpineRenderer;
 import org.javity.components.SpriteRenderer;
 import org.javity.engine.CustomScene;
-import org.javity.engine.GameObject;
-import org.javity.engine.Prefabs;
+import org.javity.engine.JGameObject;
+import org.javity.engine.JGameObjectImpl;
 import org.javity.engine.Scene;
 import org.javity.engine.SceneBulider;
-import org.javity.engine.SceneManager;
+import org.javity.engine.JSceneManager;
 
 import com.badlogic.gdx.math.Vector2;
 
-public class Scene0Bulider implements SceneBulider{
+public class Scene0Bulider implements SceneBulider {
 	@Override
-	public String getSceneJson() {
-		GameObject ground = Prefabs.createGameObject();
-		Prefabs.addComponent(ground, new SpriteRenderer("badlogic.jpg"));
-		Prefabs.addComponent(ground, new Rigidbody(true));
-		Prefabs.addComponent(ground, new RectangleCollider(1000000, 10));
-		ground.getTransform().setScale(new Vector2(1000, 0.1f));;
-		
-		GameObject logo = Prefabs.createGameObject();
-		Prefabs.addComponent(logo, new SpriteRenderer("resources/atlas/images.atlas#babel"));
-		Prefabs.addComponent(logo, new Rigidbody());
-		Prefabs.addComponent(logo, new RectangleCollider());
-		Prefabs.addComponent(logo, new Camera());
-		
-		GameObject logo3 = Prefabs.createGameObject();
-		Prefabs.addComponent(logo3, new SpineRenderer("resources/animations/skeleton.json"));
-		Prefabs.addComponent(logo3, new Rigidbody());
-		Prefabs.addComponent(logo3, new RectangleCollider());
-		Prefabs.addComponent(logo3, new Camera());
-		
-		GameObject logo2 = Prefabs.createGameObject();
-		Prefabs.addComponent(logo2, new SpriteRenderer("badlogic.jpg"));
-		Prefabs.addComponent(logo2, new Rigidbody());
-		Prefabs.addComponent(logo2, new RectangleCollider());
-		MyComponent myComponent = new MyComponent();
-		myComponent.parent = logo;
-		Prefabs.addComponent(logo2, myComponent);
-		
-		
-//		GameObject logoJson = Prefabs.createGameObjectFromResource("resources/prefabs/logo.prefab");
-		
+	public Scene getScene() {
 		Scene scene = new CustomScene();
-		scene.instantiateGameObject(logo, new Vector2(100, 400));
-		scene.instantiateGameObject(logo2, new Vector2(250, 300));
-		scene.instantiateGameObject(logo3, new Vector2(50, 500));
-		scene.instantiateGameObject(ground, new Vector2(250, 0));
-		
-		String sceneJson = SceneManager.saveToJson(scene);
-		System.out.println(sceneJson);
-		return sceneJson;
+
+		JGameObject ground = scene.instantiateGameObject(new Vector2(250, 0));
+		ground.addComponent(new SpriteRenderer("badlogic.jpg"));
+		ground.addComponent(new Rigidbody(true));
+		ground.addComponent(new RectangleCollider(1000000, 10));
+		ground.getTransform().setScale(new Vector2(1000, 0.1f));
+		;
+
+		JGameObject logo = scene.instantiateGameObject(new Vector2(100, 200));
+		logo.addComponent(new SpriteRenderer("resources/atlas/images.atlas#babel"));
+		logo.addComponent(new Rigidbody());
+		logo.addComponent(new RectangleCollider());
+		logo.addComponent(new ChangeScene());
+
+		JGameObject logo3 = scene.instantiateGameObject(new Vector2(50, 250));
+		logo3.addComponent(new SpineRenderer("resources/animations/skeleton.json#arrow"));
+		logo3.addComponent(new Rigidbody());
+		logo3.addComponent(new RectangleCollider());
+		logo3.addComponent(new TransformTest());
+		logo3.addComponent(new Camera());
+
+		JGameObject logo2 = scene.instantiateGameObject(new Vector2(250, 100));
+		logo2.addComponent(new SpriteRenderer("badlogic.jpg"));
+		logo2.addComponent(new Rigidbody(true));
+		logo2.addComponent(new RectangleCollider());
+		MyComponent myComponent = new MyComponent();
+		// myComponent.parent = logo;
+		logo2.addComponent(myComponent);
+		logo2.getTransform().setParent(logo3);
+
+		return scene;
 	}
 }
+
 
 ```
 
