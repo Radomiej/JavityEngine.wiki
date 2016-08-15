@@ -2,17 +2,10 @@
 
 ```java
 
-JGameObject logo3 = Prefabs.createGameObject();
-Prefabs.addComponent(logo3, new SpineRenderer("resources/animations/skeleton.json#arrow"));
-Prefabs.addComponent(logo3, new Rigidbody());
-Prefabs.addComponent(logo3, new RectangleCollider());
-Prefabs.addComponent(logo3, new SpineTestComponent());
-Prefabs.addComponent(logo3, new Camera());
+JGameObject arrowMan= scene.instantiateGameObject(new Vector2(50, 250));
+arrowMan.addComponent(new SpineRenderer("resources/animations/skeleton.json#arrow"));
 
 ```
-**Camera** components sets view on this object. Camera will be folow this GameObject.
-
-**Rigidbody** and **RectangleCollider** see [[Physic Scene|Use Physic on Scene]]
 
 ## Create test component which set start animation
 
