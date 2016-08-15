@@ -14,10 +14,8 @@ public class MapComponent extends DefaultComponent {
 	public void start() {
 		System.out.println("start Map");
 		for(int x = minZoom; x < maxZoom; x++){
-			JGameObject layer = Prefabs.createGameObject();
-			Prefabs.addComponent(layer, new LayerComponent(x));
-			
-			layer = JSceneManager.current.instantiateGameObject(layer, getTransform().getPosition());
+			JGameObject layer = JSceneManager.current.instantiateGameObject(getTransform().getPosition());			
+			layer .addComponent(layer, new LayerComponent(x));
 			layer.getTransform().setParent(getGameObject());			
 		}		
 	}	
