@@ -80,32 +80,25 @@ public class Scene0Bulider implements SceneBulider {
 
 ```
 
-This above code emulated manual scene creation via Unity Editor. You can use Prefab class to create custom new GameObject prefabs and add to them new components and set custom values to variable in them:
+This above code is empty scene builder, you must create scene object:
 
 ```java
-GameObject logo = Prefabs.createGameObject();
-Prefabs.addComponent(logo, new SpriteRenderer("resources/atlas/images.atlas#babel"));
-Prefabs.addComponent(logo, new Rigidbody());
-Prefabs.addComponent(logo, new RectangleCollider());
-Prefabs.addComponent(logo, new Camera());
+public class Scene0Bulider implements SceneBulider {
+	@Override
+	public Scene getScene() {
+		Scene scene = new CustomScene();
+                return scene;
+	}
+}
 ```
 
-You must create scene object too, and put all GameObject which you need to one:
+This is example of object creating:
 ```java
-Scene scene = new CustomScene();
-scene.instantiateGameObject(logo, new Vector2(100, 400));
-scene.instantiateGameObject(logo2, new Vector2(250, 300));
-scene.instantiateGameObject(logo3, new Vector2(50, 500));
-scene.instantiateGameObject(ground, new Vector2(250, 0));
+JGameObject logo = scene.instantiateGameObject(new Vector2(100, 200));
+logo.addComponent(new SpriteRenderer("resources/atlas/images.atlas#babel"));
+logo.addComponent(new Rigidbody());
+logo.addComponent(new RectangleCollider());
+logo.addComponent(new ChangeScene());
 ``` 
-
-Next parse scene to json string and return it(you don`t have must parse scene to json but it is recommended for validate good code structure in **development mode**):
-
-```java
-
-String sceneJson = SceneManager.saveToJson(scene);		
-return sceneJson;
-
-```
 
 Go to [[Basic Concepts|Basic Concepts]] for more details.
