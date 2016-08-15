@@ -62,11 +62,6 @@ public class SceneLoginBulider implements SceneBulider {
 }
 ```
 
-show:
-
-![scene preview](https://photos-4.dropbox.com/t/2/AABxUvYaeFg-gVF2jABO_X-DjIKeofq-RuMHtWHPadZBIg/12/292777228/png/32x32/3/1466294400/0/2/2016-06-18%2021_18_54-JavityApplication.png/EJi14v8DGD4gBygH/_X2KEkWISRg6aeFHEeXGLdGrYKEgJ8hGTWr1JDVx0hU?size_mode=3&size=1600x1200)
-
-
 In first you must create GameObject with Canvas component, and set skin path:
 
 
