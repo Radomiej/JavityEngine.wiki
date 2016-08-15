@@ -5,25 +5,26 @@ This is example scene:
 
 public class Scene0Bulider implements SceneBulider{
 	@Override
-	public String getSceneJson() {
-		JGameObject ground = Prefabs.createGameObject();
-		Prefabs.addComponent(ground, new SpriteRenderer("badlogic.jpg"));
-		Prefabs.addComponent(ground, new Rigidbody(true));
-		Prefabs.addComponent(ground, new RectangleCollider(1000000, 10));
-		ground.getTransform().setScale(new Vector2(1000, 0.1f));;
-		
-			
-		JGameObject logo = Prefabs.createGameObject();
-		Prefabs.addComponent(logo2, new SpriteRenderer("badlogic.jpg"));
-		Prefabs.addComponent(logo2, new Rigidbody());
-		Prefabs.addComponent(logo2, new RectangleCollider());		
-		
+	public Scene getScene() {
 		Scene scene = new CustomScene();
-		scene.instantiateGameObject(logo, new Vector2(100, 200));		
-		scene.instantiateGameObject(ground, new Vector2(250, 0));
+
+		JGameObject ground = scene.instantiateGameObject(new Vector2(250, 0));
+		ground.addComponent(new SpriteRenderer("badlogic.jpg"));
+		ground.addComponent(new Rigidbody(true));
+		ground.addComponent(new RectangleCollider(1000000, 10));
+		ground.getTransform().setScale(new Vector2(1000, 0.1f));
+
+		JGameObject logo = scene.instantiateGameObject(new Vector2(100, 200));
+		logo.addComponent(new SpriteRenderer("resources/atlas/images.atlas#babel"));
+		logo.addComponent(new Rigidbody());
+		logo.addComponent(new RectangleCollider());		
+
+		JGameObject logo3 = scene.instantiateGameObject(new Vector2(50, 250));
+		logo3.addComponent(new SpineRenderer("resources/animations/skeleton.json#arrow"));
+		logo3.addComponent(new Rigidbody());
+		logo3.addComponent(new RectangleCollider());
 		
-		String sceneJson = JSceneManager.saveToJson(scene);
-		return sceneJson;
+		return scene;
 	}
 }
 
