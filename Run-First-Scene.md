@@ -1,4 +1,6 @@
-1. Before start you must setup in all platforms run scene. Example for Desktop it look this:
+1. Before start you must setup "run scene" in all platforms . 
+
+Desktop:
 
 ```java
 
@@ -18,6 +20,24 @@ public class DesktopLauncher {
 }
 
 ```
+
+Android:
+
+```java
+
+public class AndroidLauncher extends AndroidApplication {
+	@Override
+	protected void onCreate(Bundle savedInstanceState) {
+		super.onCreate(savedInstanceState);
+		AndroidApplicationConfiguration config = new AndroidApplicationConfiguration();
+		initialize(new JavityApplication(new SceneReciveMessageBulider()), config);
+	}	
+}
+
+```
+
+
+
 
 2. Create SceneBulider in **core** project which allow you to create prefabs object and instantiate them on the scene:
 
