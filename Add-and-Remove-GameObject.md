@@ -43,3 +43,15 @@ public class MyComponent extends DefaultComponent {
 }
 
 ```
+eqivalent:
+
+```java
+
+public class MyComponent extends DefaultComponent {		
+	@Override
+	public void start() {					
+               destroyGameObject(getGameObject(), 2);		
+	}	
+}
+
+```
