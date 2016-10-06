@@ -15,6 +15,7 @@
 * [[Classes|Classes]] 
   - [[JGameObject|JGameObject]]
 * [[Extansion|Extansion]] 
+ - [[Extansion build|Extansion build]]
  - [[javity-net|javity-net]]
  - [[javity-map|javity-map]]
  - [[javity-xml-ui|javity-xml-ui]]
