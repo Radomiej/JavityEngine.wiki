@@ -14,8 +14,8 @@ public class MapComponent extends DefaultComponent {
 	public void start() {
 		System.out.println("start Map");
 		for(int x = minZoom; x < maxZoom; x++){
-			JGameObject layer = JSceneManager.current.instantiateGameObject(getTransform().getPosition());			
-			layer .addComponent(layer, new LayerComponent(x));
+			JGameObject layer = instantiateGameObject(getTransform().getPosition());			
+			layer.addComponent(layer, new LayerComponent(x));
 			layer.getTransform().setParent(getGameObject());			
 		}		
 	}	
@@ -37,7 +37,7 @@ public class MyComponent extends DefaultComponent {
 	public void update() {		
 		count--;
 		if (count == 0) {			
-		    JSceneManager.current.destroyGameObject(getGameObject());
+		    destroyGameObject(getGameObject());
 		}
 	}	
 }
