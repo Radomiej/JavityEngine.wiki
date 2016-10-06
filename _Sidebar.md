@@ -4,7 +4,8 @@
 * First steps
   - [[Installation|Installation]]
   - [[Prepare first scene|Run-First-Scene]] 
-  - [[GUI Scene|GUI Scene]] 
+  - [[XML GUI Scene|GUI Scene]] 
+  - [[Simple GUI Scene[Simple Version][depracted]|GUI Scene]] 
   - [[Touchable JGameObject|Touchable JGameObject]]
   - [[Add/Remove GameObject|Add and Remove GameObject]]
   - [[Physic Scene|Use Physic on Scene]]
