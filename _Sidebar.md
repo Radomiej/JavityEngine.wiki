@@ -4,6 +4,7 @@
 * First steps
   - [[Installation|Installation]]
   - [[Prepare first scene|Run-First-Scene]] 
+  - [[Show images and atlas region|Show images and atlas region]]
   - [[XML GUI Scene|XML GUI Scene]] 
   - [[Simple GUI Scene(deprecated)|Simple GUI Scene(deprecated)]] 
   - [[Touchable JGameObject|Touchable JGameObject]]
