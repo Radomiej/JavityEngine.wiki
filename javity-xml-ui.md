@@ -1,4 +1,4 @@
-This plugin allow create scene2d UI in XML file.
+This plugin allow create your [Scene2d UI](https://github.com/libgdx/libgdx/wiki/Scene2d.ui) in XML file.
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
