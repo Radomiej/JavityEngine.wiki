@@ -5,7 +5,7 @@
   - [[Installation|Installation]]
   - [[Prepare first scene|Run-First-Scene]] 
   - [[XML GUI Scene|XML GUI Scene]] 
-  - [[Simple GUI Scene(depracted)|Simple GUI Scene(depracted)]] 
+  - [[Simple GUI Scene(deprecated)|Simple GUI Scene(deprecated)]] 
   - [[Touchable JGameObject|Touchable JGameObject]]
   - [[Add/Remove GameObject|Add and Remove GameObject]]
   - [[Physic Scene|Use Physic on Scene]]
