@@ -20,6 +20,7 @@
  - [[javity-net|javity-net]]
  - [[javity-map|javity-map]]
  - [[javity-xml-ui|javity-xml-ui]]
+    * [[Cell|cell-xml-ui]]
     * Elements:
       - [[table|table-xml-ui]]
       - [[row|row-xml-ui]]
