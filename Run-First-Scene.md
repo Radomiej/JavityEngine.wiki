@@ -58,19 +58,6 @@ public class SceneLoginBulider implements SceneBulider {
 
 
 ```
-
-This above code is empty scene builder, you must create scene object:
-
-```java
-public class Scene0Bulider implements SceneBulider {
-	@Override
-	public Scene getScene() {
-		Scene scene = new CustomScene();
-                return scene;
-	}
-}
-```
-
 ### This is example of object creating:
 ```java
 JGameObject logo = scene.instantiateGameObject(new Vector2(100, 200));
