@@ -61,7 +61,7 @@ public class SceneLoginBulider implements SceneBulider {
 ### This is example of object creating:
 ```java
 JGameObject logo = scene.instantiateGameObject(new Vector2(100, 200));
-logo.addComponent(new SpriteRenderer("resources/atlas/images.atlas#babel"));
+logo.addComponent(new SpriteRenderer("resources/atlas/images.atlas#imageRegion"));
 logo.addComponent(new Rigidbody());
 logo.addComponent(new RectangleCollider());
 logo.addComponent(new ChangeScene());
