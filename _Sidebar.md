@@ -15,6 +15,7 @@
   - [[Custom Shape|Custom Shape]]
 * [[Classes|Classes]] 
   - [[JGameObject|JGameObject]]
+  - [[Rigidbody|Rigidbody]]
 * [[Extansion|Extansion]] 
  - [[Extansion build|Extansion build]]
  - [[javity-net|javity-net]]
