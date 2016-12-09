@@ -7,7 +7,7 @@ Javity provide easy system for fast touch input proccess, like:
 - relased
 
 You must remember that:
-* GUI elements have higher priority handle input events, it means if input collision ocurs with GUI element like button, other collisions with GameObject doesn`t proccess. 
+* GUI elements have higher priority handle input events, it means if input collision occurs with GUI element like button, other collisions with GameObject doesn`t proccess. 
 * You can detect collision only on object with RigidbodyComponent and XXXCollider components, becouse box2d system is usage for collision detect.
 
 ```java
