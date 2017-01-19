@@ -25,7 +25,7 @@ public class MyJavityGameScene implements SceneBulider {
 
 # NOTE
 
-Javity-xml-ui has by default bulid-in [cloud-form](https://github.com/czyzby/gdx-skins/tree/master/cloud-form) skins. And if you don`t need change this skin you cannot download any skins. Simple create Javity-xml-ui without skin path declaration in constructor. Example:
+Javity-xml-ui has by default bulid-in [lml](https://github.com/czyzby/gdx-skins/tree/master/lml) skin. And if you don`t need change this skin you cannot download any skins. Simple create Javity-xml-ui without skin path declaration in constructor. Example:
 
 ```java
 
