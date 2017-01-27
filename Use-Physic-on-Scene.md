@@ -40,4 +40,4 @@ public class Scene0Bulider implements SceneBulider {
 
 When you create Physic GameObject you must add:
 - [[Rigidbody|Rigidbody]] component 
-- any Collider component like **RectangleCollider**/CircleCollider(not avaiable yet)/PolygonCollider(not avaiable yet).
+- any Collider component like **RectangleCollider**/**CircleCollider**/**PolygonCollider**.
