@@ -1,4 +1,4 @@
-Extansion is a maven project which one dependence: Javity-engine in scope *provided*
+Extansion is a maven project with one dependence: Javity-engine in scope *provided*
 
 ```xml
 
@@ -18,7 +18,7 @@ Extansion is a maven project which one dependence: Javity-engine in scope *provi
 		<dependency>
 			<groupId>org.javity</groupId>
 			<artifactId>javity-engine</artifactId>
-			<version>0.0.1-SNAPSHOT</version>
+			<version>0.6.0-SNAPSHOT</version>
 			<scope>provided</scope>
 		</dependency>		
 	</dependencies>	
