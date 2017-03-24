@@ -1,5 +1,5 @@
 This plugin allow create your [Scene2d UI](https://github.com/libgdx/libgdx/wiki/Scene2d.ui) in XML file.
-Before you start use this plugin is higly recomendated familar with this two topic:
+Before you start use this plugin is highly recommended familar with this two topic:
 
 * [Scene2d UI](https://github.com/libgdx/libgdx/wiki/Scene2d.ui)
 * [tablelayout](https://github.com/EsotericSoftware/tablelayout)
