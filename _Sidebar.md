@@ -29,8 +29,6 @@
       - [[text-field|text-field-xml-ui]]
       - [[label|label-xml-ui]]
       - [[list|list-xml-ui]]
-      - [[vertical-group|vertical-group-xml-ui]]
-      - [[horizontal-group|horizontal-group-xml-ui]]
       - [[image|image-xml-ui]]
       - [[scroll-panel|scroll-panel-xml-ui]]
       - [[text-area|text-area-xml-ui]]
