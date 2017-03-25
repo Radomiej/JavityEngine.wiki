@@ -1,5 +1,5 @@
 ```xml
 
-<button name="coreTestButton" text="Core Test" />
+<button name="buttonId" text="Button Text" />
 
 ```
