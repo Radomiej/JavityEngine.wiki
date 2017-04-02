@@ -10,12 +10,12 @@ logo.addComponent(new SpriteRenderer("resources/atlas/images.png"));
 
 Show image region:
 
-`java
+```java
 
 JGameObject logo = scene.instantiateGameObject(new Vector2(100, 200));
 logo.addComponent(new SpriteRenderer("resources/atlas/images.atlas#regionName"));
 
-`
+```
 
 
 *Supported image format are: .png, .jpg, .bmp
