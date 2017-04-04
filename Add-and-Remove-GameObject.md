@@ -1,12 +1,21 @@
 ## Add new GameObject
 
-To add new GameObject you must have Prefab or other exist GameObject to clone him. And you must set new position instantiate object.
-Example:
+To add new GameObject you must invoke method **instantiateGameObject()** in Scene or JComponent object with start position.
+
+Example for Scene builder:
 
 ```java
 
-public class MapComponent extends DefaultComponent {
-	private ArrayList<JGameObjectImpl> gameObject = new ArrayList<JGameObjectImpl>();
+JGameObject gameControllerObject = scene.instantiateGameObject(new Vector2(0, 0));
+
+
+```
+Example for JComponent:
+
+```java
+
+public class MapComponent extends JComponent{
+	private ArrayList<JGameObject> gameObjects = new ArrayList<JGameObject>();
 	
 	int minZoom = 4;
 	int maxZoom = 17;
