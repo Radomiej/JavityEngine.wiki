@@ -26,7 +26,7 @@ touchableLogoObject.addComponent(new TouchableObject(2048, 2048)) //Set manually
 
 ```
 
-You must remember that in default physic based system, you can detect collision only on object with RigidbodyComponent and XXXCollider components, becouse box2d system is usage for collision detect.
+You must remember that in default physic based system, you can detect collision only on object with RigidbodyComponent and XXXCollider components, because box2d system is usage for collision detect.
 
 ```java
 
