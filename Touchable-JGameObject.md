@@ -6,9 +6,27 @@ Javity provide easy system for fast touch input proccess, like:
 - pressed
 - relased
 
-You must remember that:
-* GUI elements have higher priority handle input events, it means if input collision occurs with GUI element like button, other collisions with GameObject doesn`t proccess. 
-* You can detect collision only on object with RigidbodyComponent and XXXCollider components, becouse box2d system is usage for collision detect.
+It default enabled for physic object, if you want add touch for non-physic object, example only for SpriteRenderer or TextRenderer you must remember add TouchableObject component to this:
+
+```java
+
+JGameObject touchableLogoObject = scene.instantiateGameObject(new Vector2(250, 250));
+touchableLogoObject.addComponent(new SpriteRenderer("images/logo.png"))
+touchableLogoObject.addComponent(new TouchableObject())
+
+```
+
+if you need manually set input collision bounds, you can set it in constructor:
+
+```java
+
+JGameObject touchableLogoObject = scene.instantiateGameObject(new Vector2(250, 250));
+touchableLogoObject.addComponent(new SpriteRenderer("images/logo.png"))
+touchableLogoObject.addComponent(new TouchableObject(2048, 2048)) //Set manually input bounds
+
+```
+
+You must remember that in default physic based system, you can detect collision only on object with RigidbodyComponent and XXXCollider components, becouse box2d system is usage for collision detect.
 
 ```java
 
@@ -65,3 +83,22 @@ You can use MyComponent to input handled and move map if is dragging:
 	}
 
 ```
+
+If you need prevent input executed if some of the GUI element was touch, Javity provide easy method for that:
+
+```java
+
+@Override
+public void onMouseDragged(Vector2 draggedDelta) {
+	if (JGUI.INSTANCE.isStageHandleInput()) {//GUI elements consumed Input Event
+		return;
+	}
+		
+	Vector2 position = JCamera.getMain().getPosition();
+	position.add(-draggedDelta.x * draggedSpeed, draggedDelta.y * draggedSpeed);
+	JCamera.getMain().setPosition(position);
+}
+
+```
+
+GUI elements have higher priority handle input events, it means if input collision occurs with GUI element like button, you can check it via JGUI.INSTANCE.isStageHandleInput() method and cancel process input. 
