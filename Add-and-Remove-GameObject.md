@@ -59,7 +59,7 @@ eqivalent:
 public class MyComponent extends DefaultComponent {		
 	@Override
 	public void start() {					
-        destroyGameObject(getGameObject(), 2);		
+            destroyGameObject(getGameObject(), 2);		
 	}	
 }
 
