@@ -26,4 +26,4 @@ Extansion is a maven project with one dependence: Javity-engine in scope *provid
 
 ```
 
-If you want publish your own repository you can use FTP Server and own WWW site. This is more info: [run-your-own-maven-repository](https://stuartsierra.com/2009/09/08/run-your-own-maven-repository)
+If you want publish your own repository you can use FTP Server and own WWW site. More info: [run-your-own-maven-repository](https://stuartsierra.com/2009/09/08/run-your-own-maven-repository)
